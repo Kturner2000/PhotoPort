@@ -1,8 +1,9 @@
+import Contact from "../components/Contact/Contact";
 
-function ContactPage() {
-  return (
-    <div>ContactPage</div>
-  )
+export default function ContactPage() {
+    return (
+        <div>
+            <Contact />
+        </div>
+    )
 }
-
-export default ContactPage

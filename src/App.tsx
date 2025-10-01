@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import CategoryPage from './pages/Category'
 import ContactPage from './pages/Contact'
 import LoginPage from './pages/login/Login'
+import UploadPhotos from './pages/upload/upload'
 
 function App() {
 
@@ -19,12 +20,8 @@ function App() {
       <Route path="/category/:category" element={<CategoryPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/admin/login" element={<LoginPage />} />
-      {/* <Route path="/admin" element={
-        <ProtectedRoute>
-          <PhotoUploadPage />
-        </ProtectedRoute>
-      }
-    /> */}
+      <Route path="/admin/upload"  element={<UploadPhotos />} />
+    
 
     </Routes> 
     </div>
